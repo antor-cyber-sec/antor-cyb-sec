@@ -3,14 +3,22 @@
 > Learning in public: from zero to Bug Bounty Hunter and Purple Teamer.
 
 ## About me
-I am learning cybersecurity from zero, studying 2 hours every day. My long-term goals are to become a professional **Bug Bounty Hunter** and a **Purple Teamer** (Red Team + Blue Team), with a focus on **AI Purple Teaming** (testing and defending AI systems).
+I am learning cybersecurity from zero, studying about 2 hours every day. My long-term goals are to become a professional **Bug Bounty Hunter** and a **Purple Teamer** (Red Team + Blue Team), with a focus on **AI Purple Teaming** (testing and defending AI systems).
 
-I write every lesson in my own words and practice it hands-on. All practice is done legally and ethically: on my own computer, in labs, in CTFs, and in authorized bug bounty programs only.
+I write every lesson in my own words and practice it hands-on. All practice is done legally and ethically: in my own lab, in CTFs, and in authorized bug bounty programs only.
 
 ## Current status
-- **Phase 0: Foundation**, Networking basics completed. Starting Linux next.
-- **Days completed:** 10
-- **Study time:** about 2 hours per day
+- **Phase 0: Foundation.** Networking basics completed. Linux in progress (basics, permissions, users and processes done).
+- **Days completed:** 13
+- **Latest:** took self-exams on networking and Linux to find my weak spots. Next: searching (`find`, `grep`), pipes, `apt` and Bash.
+
+## Skills snapshot (honest)
+| Area | Level | Evidence |
+|---|---|---|
+| Networking | Beginner, basics complete | [Cheat sheet](notes/day-10.md), [mini project](projects/how-a-website-loads.md) |
+| Linux / Kali | Beginner, basics + permissions, users, processes | [Day 11](notes/day-11.md), [Day 12](notes/day-12.md), [self-test 13.5/15](notes/day-13.md) |
+| Web security | Not started | |
+| Python / Bash | Not started | |
 
 ## Progress log
 
@@ -27,19 +35,23 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 | 9 | Mini project: what happens when I type github.com | [project](projects/how-a-website-loads.md) |
 | 10 | Networking wrap-up and cheat sheet | [day-10](notes/day-10.md) |
 | 11 | Introduction to Linux (terminal basics) | [day-11](notes/day-11.md) |
-| 12 | Linux file system and networking revision | [day-12](notes/day-12.md) |
+| 12 | Linux file system (in Kali) | [day-12](notes/day-12.md) |
+| 13 | Revision and self-exams (networking, Linux) | [day-13](notes/day-13.md) |
 
 ## Featured project
 **[What Happens When I Type github.com in My Browser?](projects/how-a-website-loads.md)**: a step-by-step walkthrough of DNS, routing, TCP, TLS and HTTP, verified with real commands on my own computer.
 
+## My lab
+I practice in a Kali Linux virtual machine. See [lab setup](labs/lab-setup.md) and [learning resources](resources.md).
+
 ## Tools and commands used so far
-`ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools (Network tab)
+`ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools (Network tab), Linux commands (`pwd`, `ls`, `cd`, `cat`, `mkdir`, `touch`, `rm`, `chmod`, `ip a`, `ps`, `jobs`, `kill`)
 
 ## Roadmap
 
-- [ ] **Phase 0: Foundation** (Networking, Linux, Web basics, Bash, Python, Git)
+- [ ] **Phase 0: Foundation**
   - [x] Networking basics
-  - [ ] Linux
+  - [ ] Linux (done: basics, permissions, users, processes. Next: searching, packages, Bash basics)
   - [ ] Web basics and Bash
   - [ ] Python
   - [ ] Git and GitHub
@@ -53,12 +65,13 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 antor-cyb-sec/
 ├── README.md        You are here
 ├── notes/           Daily study notes (one file per day)
-└── projects/        Mini projects and write-ups
+├── projects/        Mini projects and write-ups
+├── labs/            Lab setup and lab notes
+└── resources.md     Practice platforms and my progress
 ```
-More folders (labs, scripts, write-ups) will be added when I start using them.
 
 ## Ethics
-I only practice on systems I own or have explicit permission to test: my own computer, labs, CTF platforms (such as PortSwigger Web Security Academy, TryHackMe, HackTheBox) and officially authorized bug bounty programs. I never test real targets without permission.
+I only practice on systems I own or have explicit permission to test: my own lab, CTF platforms (such as PortSwigger Web Security Academy, TryHackMe, HackTheBox, OverTheWire) and officially authorized bug bounty programs. I never test real targets without permission.
 
 ## Connect
 - LinkedIn: [Abdur Rahaman Antor](https://www.linkedin.com/in/abdur-rahaman-antor)
