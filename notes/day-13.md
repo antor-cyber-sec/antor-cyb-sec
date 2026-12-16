@@ -27,7 +27,7 @@
 - How to troubleshoot: ping the gateway, then 8.8.8.8, then test DNS.
 - DNS is the very first step when I type a website name.
 
-**Linux**
+**Linux** 
 - `chown`: the owner is in column 3 and the group in column 4 of `ls -l`.
 - A user is an account; a group is a set of users that share permissions. `id` shows my UID, GID and groups.
 - `/etc/shadow` stores password **hashes**, not plain passwords.
