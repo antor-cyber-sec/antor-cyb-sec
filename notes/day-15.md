@@ -21,6 +21,11 @@ All practice was done in my Kali Linux virtual machine.
 - The system showed "Not Upgrading: 459", which means 459 packages have newer versions. I did not run `apt upgrade`, because it changes many packages at once.
 - Verified with `apt list --installed | grep tree`. It printed two lines: `tree` and `libhtml-tree-perl`. `grep` shows every line that contains the word "tree", so it also found another package with "tree" in its name.
 - The system also suggested `sudo apt autoremove` for a package that is no longer needed (`iucode-tool`). I have not run it.
+- Ran `sudo apt update`. The last line said: (write what you saw)
+- `apt show tree` showed Version: (write it) and a short description.
+- Ran `tree` on my test folder and it drew the folder structure.
+- Removed it with `sudo apt remove tree`. Then `tree` said "command not found".
+
 
 ## Quiz self-check
 Score: 3 / 4
