@@ -8,7 +8,8 @@ All of these are legal places to practice. I only test systems I own or have exp
 | Networking basics | Done |
 | Linux basics (terminal, file system, basic commands) | Done |
 | Linux permissions, users, processes | Done (self-study, tested 13.5/15) |
-| Linux searching (find, grep) and packages (apt) | Planned |
+| Linux searching (find, grep) and pipes | Done |
+| Linux packages (apt) | Planned (next) |
 | Bash scripting | Planned |
 
 ## Practice platforms
@@ -23,7 +24,7 @@ All of these are legal places to practice. I only test systems I own or have exp
 - [Home lab setup](labs/lab-setup.md)
 
 ## Tools I use
-`ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools, Kali Linux (in a virtual machine), Linux commands (`ls`, `cd`, `chmod`, `ps`, `kill` and more)
+`ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools, Kali Linux (in a virtual machine), Linux commands (`ls`, `cd`, `chmod`, `ps`, `kill`, `find`, `grep` and more)
 
 ## How I study
 - About 2 hours a day: learn, practice, write notes.
