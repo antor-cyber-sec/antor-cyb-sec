@@ -8,15 +8,15 @@ I am learning cybersecurity from zero, studying about 2 hours every day. My long
 I write every lesson in my own words and practice it hands-on. All practice is done legally and ethically: in my own lab, in CTFs, and in authorized bug bounty programs only.
 
 ## Current status
-- **Phase 0: Foundation.** Networking basics completed. Linux in progress (basics, permissions, users, processes, searching and pipes done).
-- **Days completed:** 14
-- **Latest:** searching with `find` and `grep`, pipes. Next: packages with `apt`, then Bash scripting.
+- **Phase 0: Foundation.** Networking basics completed. Linux in progress (basics, permissions, users, processes, searching, pipes and packages done).
+- **Days completed:** 15
+- **Latest:** installing software with `apt`. Next: Bash scripting.
 
 ## Skills snapshot (honest)
 | Area | Level | Evidence |
 |---|---|---|
 | Networking | Beginner, basics complete | [Cheat sheet](notes/day-10.md), [mini project](projects/how-a-website-loads.md) |
-| Linux / Kali | Beginner, basics + permissions, users, processes, find/grep | [Day 11](notes/day-11.md), [Day 12](notes/day-12.md), [self-test 13.5/15](notes/day-13.md), [Day 14](notes/day-14.md) |
+| Linux / Kali | Beginner, basics + permissions, users, processes, find/grep, apt | [Day 11](notes/day-11.md), [Day 12](notes/day-12.md), [self-test 13.5/15](notes/day-13.md), [Day 14](notes/day-14.md), [Day 15](notes/day-15.md) |
 | Web security | Not started | |
 | Python / Bash | Not started | |
 
@@ -38,6 +38,7 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 | 12 | Linux file system (in Kali) | [day-12](notes/day-12.md) |
 | 13 | Revision and self-exams (networking, Linux) | [day-13](notes/day-13.md) |
 | 14 | Searching and text tools: find, grep, pipes | [day-14](notes/day-14.md) |
+| 15 | Packages with apt | [day-15](notes/day-15.md) |
 
 ## Featured project
 **[What Happens When I Type github.com in My Browser?](projects/how-a-website-loads.md)**: a step-by-step walkthrough of DNS, routing, TCP, TLS and HTTP, verified with real commands on my own computer.
@@ -46,13 +47,13 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 I practice in a Kali Linux virtual machine. See [lab setup](labs/lab-setup.md) and [learning resources](resources.md).
 
 ## Tools and commands used so far
-`ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools (Network tab), Linux commands (`pwd`, `ls`, `cd`, `cat`, `mkdir`, `touch`, `rm`, `chmod`, `ip a`, `ps`, `jobs`, `kill`, `find`, `grep`, `wc`, pipes)
+`ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools (Network tab), Linux commands (`pwd`, `ls`, `cd`, `cat`, `mkdir`, `touch`, `rm`, `chmod`, `ip a`, `ps`, `jobs`, `kill`, `find`, `grep`, `wc`, `apt`, pipes)
 
 ## Roadmap
 
 - [ ] **Phase 0: Foundation**
   - [x] Networking basics
-  - [ ] Linux (done: basics, permissions, users, processes, find/grep, pipes. Next: packages, Bash basics)
+  - [ ] Linux (done: basics, permissions, users, processes, find/grep, pipes, apt. Next: Bash basics)
   - [ ] Web basics and Bash
   - [ ] Python
   - [ ] Git and GitHub
