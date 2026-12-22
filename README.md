@@ -10,7 +10,7 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 ## Current status
 - **Phase 0: Foundation.** Networking basics completed. Linux in progress (basics, permissions, users, processes, searching, pipes and packages done).
 - **Days completed:** 15
-- **Latest:** installing software with `apt`. Next: Bash scripting.
+- **Latest:** Bash scripting basics (shebang, variables, read, quotes, chmod +x). Next: Bash conditions and loops.
 
 ## Skills snapshot (honest)
 | Area | Level | Evidence |
