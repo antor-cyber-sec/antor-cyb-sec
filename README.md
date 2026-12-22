@@ -39,6 +39,7 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 | 13 | Revision and self-exams (networking, Linux) | [day-13](notes/day-13.md) |
 | 14 | Searching and text tools: find, grep, pipes | [day-14](notes/day-14.md) |
 | 15 | Packages with apt | [day-15](notes/day-15.md) |
+| 16 | Bash scripting basics: shebang, variables, read, quotes, chmod +x | [day-16](notes/day-16.md) |
 
 ## Featured project
 **[What Happens When I Type github.com in My Browser?](projects/how-a-website-loads.md)**: a step-by-step walkthrough of DNS, routing, TCP, TLS and HTTP, verified with real commands on my own computer.
