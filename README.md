@@ -8,9 +8,8 @@ I am learning cybersecurity from zero, studying about 2 hours every day. My long
 I write every lesson in my own words and practice it hands-on. All practice is done legally and ethically: in my own lab, in CTFs, and in authorized bug bounty programs only.
 
 ## Current status
-- **Phase 0: Foundation.** Networking basics completed. Linux in progress (basics, permissions, users, processes, searching, pipes and packages done).
-- **Days completed:** 15
-- **Latest:** Bash scripting basics (shebang, variables, read, quotes, chmod +x). Next: Bash conditions and loops.
+- **Days completed:** 17
+- **Latest:** Bash conditions, loops and arguments (if/else, for, $1). Next: more Bash scripting and Python basics.
 
 ## Skills snapshot (honest)
 | Area | Level | Evidence |
