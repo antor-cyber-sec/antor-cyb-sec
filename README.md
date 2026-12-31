@@ -52,18 +52,24 @@ I practice in a Kali Linux virtual machine. See [lab setup](labs/lab-setup.md) a
 ## Tools and commands used so far
 `ipconfig`, `ping`, `nslookup`, `netstat`, `tracert`, `curl`, Chrome DevTools (Network tab), Linux commands (`pwd`, `ls`, `cd`, `cat`, `mkdir`, `touch`, `rm`, `chmod`, `ip a`, `ps`, `jobs`, `kill`, `find`, `grep`, `wc`, `apt`, pipes)
 
+
 ## Roadmap
+
+This is a plan, not a list of things I already know. Items are checked only when I have actually done them.
 
 - [ ] **Phase 0: Foundation**
   - [x] Networking basics
-  - [ ] Linux (done: basics, permissions, users, processes, find/grep, pipes, apt. Next: Bash basics)
-  - [ ] Web basics and Bash
-  - [ ] Python
-  - [ ] Git and GitHub
-- [ ] **Phase 1: Web Security Core**: OWASP Top 10, Burp Suite, XSS, SQL injection, IDOR, SSRF
-- [ ] **Phase 2: Bug Bounty**: recon, automation, advanced vulnerabilities, report writing
-- [ ] **Phase 3: Purple Teaming**: Red Team techniques, Blue Team detection, MITRE ATT&CK, detection engineering
-- [ ] **Phase 4: Professional level**: portfolio, advanced labs, job preparation
+  - [x] Linux basics (commands, permissions, users, processes, find/grep, pipes, apt)
+  - [x] Bash scripting basics
+  - [ ] Python for security (in progress: input, conditions, loops, arguments, files, command output; next: virtual environments, `requests`, JSON)
+  - [ ] Git and GitHub (web editor basics done; secret hygiene and portfolio structure next)
+- [ ] **Phase 1: Web and API security core:** HTTP in depth, Burp Suite, OWASP Top 10 (web), API security
+- [ ] **Phase 2: AI security (started alongside Phase 1):** OWASP Top 10 for LLM applications, prompt injection and agent security in my own lab (Ollama)
+- [ ] **Phase 3: Bug bounty:** recon, testing methodology, report writing, first authorized programs (web, API and AI)
+- [ ] **Phase 4: Purple teaming:** logging, detection, MITRE ATT&CK and ATLAS, attack-and-defend exercises in my own lab
+- [ ] **Phase 5: Professional level:** portfolio, advanced labs, write-ups, job preparation
+
+All practice is done only in my own lab, on intentionally vulnerable practice sites, or in programs where I have written permission.
 
 ## Repository structure
 ```text
