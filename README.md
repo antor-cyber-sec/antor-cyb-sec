@@ -84,5 +84,7 @@ antor-cyb-sec/
 ## Ethics
 I only practice on systems I own or have explicit permission to test: my own lab, CTF platforms (such as PortSwigger Web Security Academy, TryHackMe, HackTheBox, OverTheWire) and officially authorized bug bounty programs. I never test real targets without permission.
 
+For AI systems, I test only models I run myself (for example local models in Ollama) or AI features that are explicitly in scope of a bug bounty program. I do not try to make hosted AI services produce harmful content.
+
 ## Connect
 - LinkedIn: [Abdur Rahaman Antor](https://www.linkedin.com/in/abdur-rahaman-antor)
