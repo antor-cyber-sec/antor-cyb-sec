@@ -42,6 +42,7 @@ I write every lesson in my own words and practice it hands-on. All practice is d
 | 17 | Bash conditions, loops and arguments: if/else, for, $1 | [day-17](notes/day-17.md) |
 | 18 | Bash elif, while loops and argument checks | [day-18](notes/day-18.md) |
 | 19 | Bash tasks in Python: input, if/elif, while, sys.argv, subprocess | [day-19](notes/day-19.md) |
+| 20 | Python files and command output: open, with, file modes, subprocess | [day-20](notes/day-20.md) |
 ## Featured project
 **[What Happens When I Type github.com in My Browser?](projects/how-a-website-loads.md)**: a step-by-step walkthrough of DNS, routing, TCP, TLS and HTTP, verified with real commands on my own computer.
 
